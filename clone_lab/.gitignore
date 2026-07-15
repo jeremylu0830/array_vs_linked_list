@@ -1,0 +1,5 @@
+# 編譯產物
+clone_demo
+clone_toggle
+pthread_demo
+*.o
